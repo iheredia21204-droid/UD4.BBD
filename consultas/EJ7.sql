@@ -1,0 +1,1 @@
+SELECT * FROM Exercici7.Venedor;

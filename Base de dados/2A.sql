@@ -1,0 +1,1 @@
+SELECT * FROM `Exercici2.a`.CONSULTA;
